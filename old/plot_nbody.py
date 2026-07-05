@@ -277,7 +277,7 @@ class Plot_Nbody():
         range=None,
         m_threshold=300,
         flag_show=True,
-        flag_title=True,
+        flag_title=False,
         flag_velocity=False,   # ⭐ 新增开关
         flag_rcore=False,
         flag_legend=False,
